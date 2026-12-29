@@ -1,0 +1,17 @@
+# Python 缓存与虚拟环境
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 本地数据文件（由脚本自动生成，无需纳入版本控制）
+data/*.csv
+
+# 本地输出图表（由脚本自动生成）
+output/*.png
+
+
+# IDE 配置文件
+.idea/
+.vscode/
+.DS_Store
